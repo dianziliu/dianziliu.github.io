@@ -30,5 +30,13 @@
       initials: "SZ"
       photo: "/images/student/zhushuai.jpg"
 
+    - name: "Qilin Liu"
+      program: "B.E."
+      period: "2024–Present" 
+      research: "Intelligent Publishing"
+      initials: "QL"
+      photo: "/images/student/liuqilin.jpg"
+
+
 - title: "Alumni"
   students: []
